@@ -29,6 +29,7 @@ Supported by: [GuardRails.io](https://www.guardrails.io)
 
 - [Snuffleupagus](https://snuffleupagus.rtfd.io) - Security mondule for PHP7/8, the successsor to [suhosin](http://suhosin.org/stories/index.html).
 - [Secure-Headers](https://github.com/BePsvPT/secure-headers) - Add security related headers to HTTP response.
+- [BetaGuard Loader](https://github.com/betaguards/betaloader) - PHP 8.1-8.6 Zend extension loaders (.so / .dll) for PHP-FPM and LiteSpeed LSPHP with multi-panel installer.
 
 ## Static Code Analysis
 
