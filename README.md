@@ -29,6 +29,7 @@ Supported by: [GuardRails.io](https://www.guardrails.io)
 
 - [Snuffleupagus](https://snuffleupagus.rtfd.io) - Security mondule for PHP7/8, the successsor to [suhosin](http://suhosin.org/stories/index.html).
 - [Secure-Headers](https://github.com/BePsvPT/secure-headers) - Add security related headers to HTTP response.
+- [BetaGuard Encoder](https://github.com/betaguards/betaencoder) - Desktop and CLI PHP 8.1-8.6 code encoder and obfuscator with multi-layer BGF1 v2 containers and licensing.
 
 ## Static Code Analysis
 
